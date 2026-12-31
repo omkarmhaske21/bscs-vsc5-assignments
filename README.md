@@ -42,3 +42,6 @@ branching, merging, and collaboration.
 ## Learning Progress
 Learning Git branching and merging.
 
+This is the main branch version.
+
+This is the updated main branch version.
