@@ -37,3 +37,8 @@ for the BSCS VSC5 course.
 ## Purpose
 To learn version control, repository management,
 branching, merging, and collaboration.
+
+
+## Learning Progress
+Learning Git branching and merging.
+
